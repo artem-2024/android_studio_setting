@@ -1,0 +1,23 @@
+<keymap version="1" name="macOS copy" parent="Mac OS X 10.5+">
+  <action id="TriggerCosySelectionChatAction">
+    <keyboard-shortcut first-keystroke="alt l" />
+  </action>
+  <action id="android.deploy.ApplyChanges">
+    <keyboard-shortcut first-keystroke="ctrl meta e" />
+  </action>
+  <action id="android.deploy.CodeSwap">
+    <keyboard-shortcut first-keystroke="shift ctrl meta e" />
+  </action>
+  <action id="cn.wind.action.AutoNextLineAction">
+    <keyboard-shortcut first-keystroke="meta numpad3" />
+  </action>
+  <action id="cn.wind.action.FuckGankAction">
+    <keyboard-shortcut first-keystroke="meta decimal" />
+  </action>
+  <action id="cn.wind.action.NextAction">
+    <keyboard-shortcut first-keystroke="meta numpad2" />
+  </action>
+  <action id="cn.wind.action.PrevAction">
+    <keyboard-shortcut first-keystroke="meta numpad1" />
+  </action>
+</keymap>

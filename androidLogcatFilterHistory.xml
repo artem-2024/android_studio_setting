@@ -1,0 +1,14 @@
+<application>
+  <component name="AndroidLogcatFilterHistory">
+    <option name="mostRecentlyUsed" value="com.example.callrecorderuploader" />
+    <option name="nonFavorites">
+      <list>
+        <option value="com.example.callrecorderuploader" />
+        <option value="com.congra.congra_crm" />
+        <option value="package:com.congra.school.congra_school " />
+        <option value="level:error " />
+        <option value="package:mine" />
+      </list>
+    </option>
+  </component>
+</application>

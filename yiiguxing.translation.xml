@@ -1,0 +1,145 @@
+<application>
+  <component name="AppStorage">
+    <option name="newTranslationDialogX" value="228" />
+    <option name="newTranslationDialogY" value="334" />
+    <histories>
+      <item value="收藏" />
+      <item value="shou'c" />
+      <item value="登记" />
+      <item value="报名" />
+      <item value="富文本" />
+      <item value="The [turns] argument must not be null." />
+      <item value="category" />
+      <item value="一级" />
+      <item value="yi'ji" />
+      <item value="单列" />
+      <item value="Singe" />
+      <item value="协议" />
+      <item value="The color to display behind the sublist when expanded." />
+      <item value="When not null, defines the background color of tile when the sublist is collapsed." />
+      <item value="Course Chapter List Child" />
+      <item value="Catalog" />
+      <item value="章节" />
+      <item value="zang'jie" />
+      <item value="目录" />
+      <item value="评分" />
+      <item value="ping'f" />
+      <item value="Course Feedback Child" />
+      <item value="简介" />
+      <item value="Set the [value] to empty. After calling this function, [text] will be the empty string and the selection will be collapsed at zero offset. Calling this will notify all the listeners of this [TextEditingController] that they need to update (it calls [notifyListeners]). For this reason, this method should only be called between frames, e.g. in response to user actions, not during the build, layout, or paint phases." />
+      <item value="series" />
+      <item value="一系列series" />
+      <item value="一系列" />
+      <item value="yi'xi" />
+      <item value="yi'xie'li" />
+      <item value="系列" />
+      <item value="xi" />
+      <item value="分钟" />
+      <item value="guide" />
+      <item value="Remove the process listener after emulator termination (#6377)&#10;Remove obsolete code from NPW (#6374)&#10;Check for disposed project (#6371)&#10;Remove platform availability channel warning (#6356)&#10;Show values of TypedDataList in debugger (#6369)" />
+      <item value="Could not resolve com.tencent.liteav:LiteAVSDK_Player:latest.release." />
+      <item value="Explicitly ignores a future. Not all futures need to be awaited. The Dart linter has an optional [&quot;unawaited futures&quot; lint](https:dart-lang.github.iolinterlintsunawaited_futures.html) which enforces that potential futures (expressions with a static type of [Future] or `Future?`) in asynchronous functions are handled somehow. If a particular future value doesn't need to be awaited, you can call `unawaited(...)` with it, which will avoid the lint, simply because the expression no longer has type [Future]. Using `unawaited` has no other effect. You should use `unawaited` to convey the intention of deliberately not waiting for the future. If the future completes with an error, it was likely a mistake to not await it. That error will still occur and will be considered unhandled unless the same future is awaited (or otherwise handled) elsewhere too. Because of that, `unawaited` should only be used for futures that are expected to complete with a value. You can use [FutureExtensions.ignore] if you also don't want to know about errors from this future." />
+      <item value="failed to get memory consumption info" />
+      <item value="Couldn't load memtrack module" />
+      <item value="Http request headers. The keys of initial headers will be converted to lowercase, for example 'Content-Type' will be converted to 'content-type'. The key of Header Map is case-insensitive, eg: content-type and Content-Type are regard as the same key." />
+      <item value="allows you to easily add events that repeat in a pattern. For example, this will add an event to every Monday:" />
+      <item value="Function that assigns a list of events to a specified day." />
+      <item value="add Repaint Boundaries" />
+      <item value="add Automatic Keep Alives" />
+      <item value="darkside" />
+      <item value="dark" />
+      <item value="da" />
+      <item value="aserf" />
+      <item value="dar" />
+      <item value="organization Name" />
+      <item value="does not support the minimum OS Version specified in the Info.plist." />
+    </histories>
+    <option name="languageScores">
+      <map>
+        <entry key="CHINESE" value="186" />
+        <entry key="ENGLISH" value="187" />
+      </map>
+    </option>
+  </component>
+  <component name="Cache">
+    <option name="lastTrimTime" value="1669879365543" />
+  </component>
+  <component name="Translation.Cache">
+    <option name="lastTrimTime" value="1746697310693" />
+  </component>
+  <component name="Translation.Settings">
+    <option name="primaryLanguage" value="CHINESE" />
+    <option name="showExplanation" value="true" />
+    <option name="showWordsOnStartup" value="true" />
+    <option name="translator" value="MICROSOFT" />
+  </component>
+  <component name="Translation.States">
+    <option name="translationDialogHeight" value="260" />
+    <option name="translationDialogLocationX" value="807" />
+    <option name="translationDialogLocationY" value="458" />
+    <histories>
+      <item value="comprehensive Law Form" />
+      <item value="Unable to resolve package &quot;jpush_flutter&quot; with the given git parameters." />
+      <item value="that forces input to be a single line." />
+      <item value="single Line Formatter" />
+      <item value="The number is decimal, allowing a decimal point to provide fractional. This flag is only used for the [number] input type, otherwise `null`. Use `const TextInputType.numberWithOptions(decimal: true)` to set this." />
+      <item value="The number is signed, allowing a positive or negative sign at the start. This flag is only used for the [number] input type, otherwise `null`. Use `const TextInputType.numberWithOptions(signed: true)` to set this." />
+      <item value="Returns a lazy iterable of the [count] first elements of this iterable. The returned `Iterable` may contain fewer than `count` elements, if `this` contains fewer than `count` elements. The elements can be computed by stepping through [iterator] until [count] elements have been seen. The `count` must not be negative. Example: ```dart final numbers = &lt;int&gt;[1, 2, 3, 5, 6, 7]; final result = numbers.take(4); (1, 2, 3, 5) final takeAll = numbers.take(100); (1, 2, 3, 5, 6, 7)" />
+      <item value="Insufficient Balance" />
+      <item value="The node that currently has the primary focus." />
+      <item value="temporarily" />
+      <item value="暂时" />
+      <item value="zhan" />
+      <item value="zhan'shi" />
+      <item value="lowkick" />
+      <item value="bodykick" />
+      <item value="uploaded Url" />
+      <item value="存在" />
+      <item value="For web, it may be necessary for a file to know its MIME type." />
+      <item value="guess" />
+      <item value="guess Phone" />
+      <item value="Query parameter used to specify the starting record to return." />
+      <item value="kit" />
+      <item value="Whether to show the overscroll glow on the side with negative scroll offsets." />
+      <item value="Whether to show the overscroll glow on the side with positive scroll offsets." />
+      <item value="show Glow Leading" />
+      <item value="show Glow Trailing" />
+      <item value="Invoked when a non-existent method or property is accessed. A dynamic member invocation can attempt to call a member which doesn't exist on the receiving object. Example: ```dart dynamic object = 1; object.add(42); Statically allowed, run-time error ``` This invalid code will invoke the `noSuchMethod` method of the integer `1` with an [Invocation] representing the `.add(42)` call and arguments (which then throws). Classes can override [noSuchMethod] to provide custom behavior for such invalid dynamic invocations. A class with a non-default [noSuchMethod] invocation can also omit implementations for members of its interface. Example: ```dart class MockList&lt;T&gt; implements List&lt;T&gt; { noSuchMethod(Invocation invocation) { log(invocation); super.noSuchMethod(invocation); Will throw. } } void main() { MockList().add(42); } ``` This code has no compile-time warnings or errors even though the `MockList` class has no concrete implementation of any of the `List` interface methods. Calls to `List` methods are forwarded to `noSuchMethod`, so this code will `log` an invocation similar to `Invocation.method(add, [42])` and then throw. If a value is returned from `noSuchMethod`, it becomes the result of the original invocation. If the value is not of a type that can be returned by the original invocation, a type error occurs at the invocation. The default behavior is to throw a [NoSuchMethodError]." />
+      <item value="Insert" />
+      <item value="decimal" />
+      <item value="公证" />
+      <item value="lawsuit" />
+      <item value="诉讼" />
+      <item value="shu'song" />
+      <item value="shu'so" />
+      <item value="shu's" />
+      <item value="涉及诉讼" />
+      <item value="涉及shu'song" />
+      <item value="涉及shu's" />
+      <item value="涉及shu'shi" />
+      <item value="涉及" />
+      <item value="she'ji" />
+      <item value="she'shu" />
+      <item value="loan" />
+      <item value="贷款" />
+      <item value="answered Externally" />
+      <item value="todo comment" />
+      <item value="missed incoming call" />
+      <item value="change" />
+      <item value="chang'e" />
+      <item value="The child is forced to fill the available space. The [Expanded] widget assigns this kind of [FlexFit] to its child." />
+    </histories>
+    <option name="languageScores">
+      <map>
+        <entry key="CHINESE" value="1492" />
+        <entry key="ENGLISH" value="1493" />
+        <entry key="FRENCH" value="2" />
+        <entry key="GERMAN" value="2" />
+        <entry key="ITALIAN" value="1" />
+        <entry key="KOREAN" value="1" />
+        <entry key="RUSSIAN" value="2" />
+        <entry key="SCOTS_GAELIC" value="1" />
+      </map>
+    </option>
+  </component>
+</application>
